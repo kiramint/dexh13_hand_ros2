@@ -14,7 +14,7 @@ def generate_launch_description():
             DeclareLaunchArgument("camera_port", default_value="none"),
             DeclareLaunchArgument("connect_on_start", default_value="true"),
             DeclareLaunchArgument("enable_on_start", default_value="true"),
-            DeclareLaunchArgument("init_on_start", default_value="false"),
+            DeclareLaunchArgument("init_on_start", default_value="true"),
             DeclareLaunchArgument("control_mode", default_value="position"),
             DeclareLaunchArgument("state_hz", default_value="30.0"),
             DeclareLaunchArgument("tactile_hz", default_value="30.0"),
