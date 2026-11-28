@@ -16,10 +16,11 @@ def generate_launch_description():
             DeclareLaunchArgument("enable_on_start", default_value="true"),
             DeclareLaunchArgument("init_on_start", default_value="true"),
             DeclareLaunchArgument("control_mode", default_value="position"),
-            DeclareLaunchArgument("state_hz", default_value="30.0"),
-            DeclareLaunchArgument("tactile_hz", default_value="30.0"),
-            DeclareLaunchArgument("press_force_hz", default_value="30.0"),
-            DeclareLaunchArgument("force_control_hz", default_value="30.0"),
+            DeclareLaunchArgument("state_hz", default_value="100.0"),
+            DeclareLaunchArgument("tactile_hz", default_value="100.0"),
+            DeclareLaunchArgument("press_force_hz", default_value="100.0"),
+            DeclareLaunchArgument("force_control_hz", default_value="100.0"),
+            DeclareLaunchArgument("tactile_detail_hz", default_value="0.0"),    #60 hz max
             Node(
                 package="dexh13_hand",
                 executable="hand_node",
@@ -43,6 +44,7 @@ def generate_launch_description():
                         "tactile_hz": LaunchConfiguration("tactile_hz"),
                         "press_force_hz": LaunchConfiguration("press_force_hz"),
                         "force_control_hz": LaunchConfiguration("force_control_hz"),
+                        "tactile_detail_hz": LaunchConfiguration("tactile_detail_hz")
                     }
                 ],
             ),
